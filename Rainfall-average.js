@@ -15,3 +15,6 @@ Notes:
   if functions mean or variance have as parameter town a city which has no records return -1 or -1.0 (depending on the language)
   Don't truncate or round: the tests will pass if abs(your_result - test_result) <= 1e-2 or abs((your_result - test_result) / test_result) <= 1e-6 depending on the language.
 */
+
+
+// Solution
