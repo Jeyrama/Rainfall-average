@@ -50,3 +50,5 @@ function variance(town, str) {
   let history = parse(town, str);
   return history.length ? Math.variance(history) : -1;
 }
+
+// or
